@@ -1,2 +1,4 @@
 "1.lerroa"
 "Main adarrean lerro berria"
+"Lerro gehitzen ari gara"
+"Beste lerro berri bat" 
