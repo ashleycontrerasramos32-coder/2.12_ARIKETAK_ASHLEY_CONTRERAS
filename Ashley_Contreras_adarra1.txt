@@ -2,3 +2,4 @@
 "Main adarrean lerro berria"
 "Lerro gehitzen ari gara"
 "Beste lerro berri bat" 
+4. kapitulua: Urruneko biltegien klonazioa
